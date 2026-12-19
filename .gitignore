@@ -1,0 +1,21 @@
+# Competition data: download it from the Kaggle competition page (see README)
+datasets/
+csv_files/train.csv
+csv_files/sample_submission.csv
+
+# Trained weights and caches: too large for git, rebuilt by the notebooks
+models/
+embeddings/
+*.pt
+*.pth
+*.npz
+
+# Run logs written by scripts/
+*.log
+console*.txt
+
+# Python, Jupyter and environments
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.zip

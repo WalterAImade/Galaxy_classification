@@ -1,0 +1,15 @@
+# Install a CUDA build of PyTorch for training (https://pytorch.org); the CPU build is enough for the ensemble notebooks
+torch>=2.4
+torchvision>=0.19
+timm>=1.0.20          # DINOv3 weights need timm 1.0.20 or later
+torchinfo
+numpy
+pandas
+scipy
+scikit-learn
+scikit-image
+pillow
+matplotlib
+seaborn
+jupyter
+nbconvert            # used by scripts/ to execute the notebooks
